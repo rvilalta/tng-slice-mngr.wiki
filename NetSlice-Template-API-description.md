@@ -10,10 +10,10 @@
 
 
 # /api/nst/v1/descriptors/{nstId}
-* GET
+* GET: Retrieves the information of a specific NST selected by its nstId (uuid)
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nst/v1/descriptors/{nstId}
 
-* DELETE
+* DELETE: Deletes a specific NST selected by its nstId (uuid)
 
       curl -X DELETE http://pre-int-sp-ath.5gtango.eu:5998/api/nst/v1/descriptors/{nstId}
