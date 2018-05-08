@@ -2,6 +2,6 @@
 * POST
 * GET
 
-# /api/nst/v1/descriptors/<nstId>
+# /api/nst/v1/descriptors/{nstId}
 * GET
 * DELETE
