@@ -6,4 +6,4 @@ The Slice Manager has two objects to deal with. On one hand, there is the Networ
 
 Following this, the wiki for this component is divided in two sections:
 * NetSlice Template API
-* NetSlice Instance API
+* [NetSlice Instance API](https://github.com/rvilalta/tng-slice-mngr/wiki/NetSlice-Instance-API-description)
