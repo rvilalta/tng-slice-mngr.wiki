@@ -13,6 +13,7 @@
 
 ## Terminate a Network Slice Instantiation:
 
-ATTENTION!! On the _terminateTime_ parameter use the following data format **2019-04-11T10:55:30.560Z** to define a date when the NSI will be terminated. Otherwhise, give a value of 0 to terminate the NSI in real time.
+**ATTENTION!!**
+On the _terminateTime_ parameter use the following data format **2019-04-11T10:55:30.560Z** to define a date when the NSI will be terminated. Otherwhise, give a value of 0 to terminate the NSI in real time.
 
       curl -i -H "Content-Type:application/json" -X POST -d '{"terminateTime": "_time_"}' http://{base_url}:5998/api/nsilcm/v1/nsi/<nsiId>/terminate
