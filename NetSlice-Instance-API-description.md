@@ -18,6 +18,6 @@
 **ATTENTION!!**
 The value given to the "_terminateTime_" parameter can have **TWO OPTIONS**:
 1. To define a future date&time whe to terminate the instance, use the following data format **2019-04-11T10:55:30.560Z**.
-2. To terminate the instance instantly, simply give a value of "0".
+2. To terminate the instance instantly, simply give a value of **0**.
 
 
