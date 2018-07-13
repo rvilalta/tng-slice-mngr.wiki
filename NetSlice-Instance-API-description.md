@@ -1,13 +1,16 @@
 # /api/nsilcm/v1/nsi
+## How to instantiate a Network Slice:
 * POST: Creates and instantiates a new NSI (based on one NST)
 
       curl -i -H "Content-Type:application/json" -X POST -d'{"nsiName": "_nsiName_", "nsiDescription": "_nsiDescription_", "nstId": "_nstID_"}' http://{base_url}:5998/api/nsilcm/v1/nsi
 
+## How to request the informtion of a specific Network Slice Instantiation:
 * GET: Retrieves the information of all NSI
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nsilcm/v1/nsi
 
 # /api/nsilcm/v1/nsi/{nsiId}
+## How to request the information of all Network Slice instatiations:
 * GET: Retrieves the information of one specifici NSI seelcted by its nsiId
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nsilcm/v1/nsi/{nsiId}
