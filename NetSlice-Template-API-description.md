@@ -5,7 +5,7 @@ The following command allows you to create a Network SLice Template and define w
 
 The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal with a status code equal to 201.
 
-      {
+    {
     "created_at": "2018-06-08T10:36:53.425+00:00",
     "md5": "5024cfde7637ab98f086ff51bd158bc9",
     "nstd": {
@@ -27,7 +27,7 @@ The following json structure shows the response of the previous curl command and
     "updated_at": "2018-06-08T10:36:53.425+00:00",
     "username": null,
     "uuid": "096c26f9-6142-43d2-8521-57cea9e76c6c"
-  }
+    }
 
 ## Request the information of all Network Slice Templates:
 The following command allows you to get the latest information of all existing Network Slice Templates.
