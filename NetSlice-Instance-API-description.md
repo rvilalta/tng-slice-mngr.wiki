@@ -3,7 +3,7 @@ The following command allows you to launch an instantiation of a Network SLice T
 
       curl -i -H "Content-Type:application/json" -X POST -d'{"nsiName": "_nsiName_", "nsiDescription": "_nsiDescription_", "nstId": "_nstID_"}' http://{base_url}:5998/api/nsilcm/v1/nsi
 
-The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal. As described in this [son-gkeeper](https://github.com/sonata-nfv/son-gkeeper/wiki/Requests-usage#create-request), it mgiht take some time to get the instantiation done (depending on the services inside the template).
+The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal. As described in this [son-gkeeper](https://github.com/sonata-nfv/son-gkeeper/wiki/Requests-usage#create-request), it might take some time to get the instantiation done (depending on the services inside the template). The status code of this response is equal to 201.
 
       {
       "description": "Rubik_descriptor",
@@ -25,16 +25,25 @@ The following json structure shows the response of the previous curl command and
     }
 
 ## Request the information of all Network Slice instatiations:
+The following command allows you to get the latest information of all existing Network Slice Instantiations.
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nsilcm/v1/nsi
 
+The response of this command is a list of json elements like the one returned on the instantiation operation with a status code equal to 200.
+
 ## Request the information of a Network Slice Instantiation:
+The following command allows you to get the latest information of a specific Network Slice Instantiation selected with its "uuid - {nsiId}".
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nsilcm/v1/nsi/{nsiId}
 
+The response of this command is a json element like the one returned on the instantiation operation with a status code equal to 200.
+
 ## Terminate a Network Slice Instantiation:
+The following command allows you to terminate/delete the Network Slice instantiation and its related network services instances.
 
       curl -i -H "Content-Type:application/json" -X POST -d '{"terminateTime": "_time_"}' http://{base_url}:5998/api/nsilcm/v1/nsi/<nsiId>/terminate
+
+The response to this command should be empty with a status code equal to 204.
 
 **ATTENTION!!**
 The value given to the "_terminateTime_" parameter can have **TWO OPTIONS**:
