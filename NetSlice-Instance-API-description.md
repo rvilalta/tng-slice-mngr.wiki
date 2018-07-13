@@ -12,7 +12,7 @@
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nsilcm/v1/nsi/{nsiId}
 
-# /api/nsilcm/v1/nsi/{nsiId}/terminate  --> NEEDS TO BE IMPROVED
+# /api/nsilcm/v1/nsi/{nsiId}/terminate
 * POST: Terminates a specific NSI selected by its nsiID
 
 On the _terminateTime_ parameter use the following data format: 2019-04-11T10:55:30.560Z to define a date when the NSI will be terminated. Otherwhise, give a value of 0 to terminate the NSI in real time.
