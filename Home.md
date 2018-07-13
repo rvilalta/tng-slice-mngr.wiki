@@ -1,7 +1,9 @@
-#Welcome to the **tng-slice-mngr wiki**!
+# Welcome to the **tng-slice-mngr wiki**!
 
-Here we document the SONATA's NetSlice manager component, both in terms of its internal design and usage.
+Here we document the Network Slice Manager module belonging to SONATA (by 5GTango), both in terms of its internal design and usage.
 
-This wiki is divided in two sections:
+The Slice Manager has two objects to deal with. On one hand, there is the Network Slice Template and on the other hand, the network Slice Instantiation. The first component defines a set of services that might be deployed into a part of the network later on by using an instantiation of that template thorugh a Network Slice Instantiation object.
+
+Following this, the wiki for this component is divided in two sections:
 * NetSlice Template API
 * NetSlice Instance API
