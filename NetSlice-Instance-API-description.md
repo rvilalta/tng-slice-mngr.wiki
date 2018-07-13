@@ -1,12 +1,34 @@
 ## Instantiate a Network Slice:
+The following command allows you to launch an instantiation of a Network SLice Template (which contains might contain one or more Network Services inside).
 
       curl -i -H "Content-Type:application/json" -X POST -d'{"nsiName": "_nsiName_", "nsiDescription": "_nsiDescription_", "nstId": "_nstID_"}' http://{base_url}:5998/api/nsilcm/v1/nsi
+
+The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal.
+
+      {
+      "description": "Rubik_descriptor",
+      "flavorId": "",
+      "id": "deb3a1fc-2493-4d76-a65d-9ac129a213fb",
+      "instantiateTime": "2018-05-11T14:16:10.773473",
+      "name": "Rubik_name",
+      "netServInstance_Uuid": [
+        "dc8fafaf-6fab-4b4c-a6c7-a1fb5d4c2ce8"
+      ],
+      "nsiState": "INSTANTIATED",
+      "nstId": "26c540a8-1e70-4242-beef-5e77dfa05a41",
+      "nstInfoId": "",
+      "sapInfo": "",
+      "scaleTime": "",
+      "terminateTime": "",
+      "updateTime": "",
+      "vendor": "5gTango"
+    }
 
 ## Request the information of all Network Slice instatiations:
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nsilcm/v1/nsi
 
-## Request the informtion of a Network Slice Instantiation:
+## Request the information of a Network Slice Instantiation:
 
       curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://{base_url}:5998/api/nsilcm/v1/nsi/{nsiId}
 
