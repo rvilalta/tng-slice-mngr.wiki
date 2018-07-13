@@ -6,27 +6,27 @@ The following command allows you to create a Network SLice Template and define w
 The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal with a status code equal to 201.
 
     {
-    "created_at": "2018-06-08T10:36:53.425+00:00",
-    "md5": "5024cfde7637ab98f086ff51bd158bc9",
-    "nstd": {
-      "author": "5gTango",
-      "name": "tango_NST",
-      "notificationTypes": "",
-      "nstNsdIds": [
-        "6a01afdc-9d42-4bc9-866c-a8a3868fdf5e"
-      ],
-      "onboardingState": "ENABLED",
-      "operationalState": "ENABLED",
-      "usageState": "NOT_IN_USE",
-      "userDefinedData": "",
-      "vendor": "5gTango",
-      "version": "1.0"
-    },
-    "signature": null,
-    "status": "active",
-    "updated_at": "2018-06-08T10:36:53.425+00:00",
-    "username": null,
-    "uuid": "096c26f9-6142-43d2-8521-57cea9e76c6c"
+     "created_at": "2018-06-08T10:36:53.425+00:00",
+     "md5": "5024cfde7637ab98f086ff51bd158bc9",
+     "nstd": {
+       "author": "5gTango",
+       "name": "tango_NST",
+       "notificationTypes": "",
+       "nstNsdIds": [
+         "6a01afdc-9d42-4bc9-866c-a8a3868fdf5e"
+       ],
+       "onboardingState": "ENABLED",
+       "operationalState": "ENABLED",
+       "usageState": "NOT_IN_USE",
+       "userDefinedData": "",
+       "vendor": "5gTango",
+       "version": "1.0"
+     },
+     "signature": null,
+     "status": "active",
+     "updated_at": "2018-06-08T10:36:53.425+00:00",
+     "username": null,
+     "uuid": "096c26f9-6142-43d2-8521-57cea9e76c6c"
     }
 
 ## Request the information of all Network Slice Templates:
