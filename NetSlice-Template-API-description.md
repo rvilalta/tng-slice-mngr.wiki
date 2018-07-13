@@ -1,9 +1,11 @@
 ## Create a new Network Slice Template
 The following command allows you to create a Network SLice Template and define which Network Services will compose it by using their uuids.
 
-      curl -i -H "Content-Type:application/json" -X POST -d'{"nstName":"_NSTName_", "nstVersion":_versionNum_, "nstDesigner":"_designerName_", "nstNsdIds":[{"nstNsdId":"_NSuuid_"},{"nstNsdId":"_NSuuid_"}]}' http://{base_url}:5998/api/nst/v1/descriptors
+      curl -i -H "Content-Type:application/json" -X POST -d'{"nstName":"_NSTName_", "nstVersion":"_versionNum_", "author":"_designerName_", "nstNsdIds":[{"nstNsdId":"_NSuuid_"},{"nstNsdId":"_NSuuid_"}]}' http://{base_url}:5998/api/nst/v1/descriptors
 
 The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal with a status code equal to 201.
+
+    curl -i -H "Content-Type:application/json" -X POST -d'{"nstName":"tango_NST", "nstVersion":"1.0", "author":"5gTango", "nstNsdIds":[{"nstNsdId":"6a01afdc-9d42-4bc9-866c-a8a3868fdf5e"}]}' http://{base_url}:5998/api/nst/v1/descriptors
 
     {
      "created_at": "2018-06-08T10:36:53.425+00:00",
@@ -46,7 +48,7 @@ The response of this command is a json element like the one returned on the inst
 ## Delete a Network Slice Template:
 The following command allows you to terminate/delete the Network Slice Template by using its nstId (uuid).
 
-      curl -X DELETE http://pre-int-sp-ath.5gtango.eu:5998/api/nst/v1/descriptors/{nstId}
+      curl -X DELETE http://{base_url}:5998/api/nst/v1/descriptors/{nstId}
 
 The response to this command should be empty with a status code equal to 204.
 
