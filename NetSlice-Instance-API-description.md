@@ -5,12 +5,14 @@ The following command allows you to launch an instantiation of a Network SLice T
 
 The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal. As described in this [son-gkeeper](https://github.com/sonata-nfv/son-gkeeper/wiki/Requests-usage#create-request), it might take some time to get the instantiation done (depending on the services inside the template). The status code of this response is equal to 201.
 
+      curl -i -H "Content-Type: application/json" -X POST -d'{"name": "NSI_name", "description": "NSI_descriptor", "nstId": "26c540a8-1e70-4242-beef-5e77dfa05a41"}' http://pre-int-sp-ath.5gtango.eu:5998/api/nsilcm/v1/nsi
+
       {
-      "description": "Rubik_descriptor",
+      "description": "NSI_descriptor",
       "flavorId": "",
       "id": "deb3a1fc-2493-4d76-a65d-9ac129a213fb",
       "instantiateTime": "2018-05-11T14:16:10.773473",
-      "name": "Rubik_name",
+      "name": "NSI_name",
       "netServInstance_Uuid": [
         "dc8fafaf-6fab-4b4c-a6c7-a1fb5d4c2ce8"
       ],
