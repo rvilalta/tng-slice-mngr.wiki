@@ -10,23 +10,26 @@ The following json structure shows the response of the previous curl command and
       curl -i -H "Content-Type: application/json" -X POST -d'{"name": "NSI_name", "description": "NSI_descriptor", "nstId": "26c540a8-1e70-4242-beef-5e77dfa05a41"}' http://pre-int-sp-ath.5gtango.eu:5998/api/nsilcm/v1/nsi
 
       {
+      "created_at": "2018-07-16T14:03:02.204+00:00",
       "description": "NSI_descriptor",
       "flavorId": "",
-      "id": "deb3a1fc-2493-4d76-a65d-9ac129a213fb",
-      "instantiateTime": "2018-05-11T14:16:10.773473",
-      "name": "NSI_name",
+      "instantiateTime": "2018-07-16T14:01:31.447547",
+      "name": "NSI_16072019_1600",
       "netServInstance_Uuid": [
-        "dc8fafaf-6fab-4b4c-a6c7-a1fb5d4c2ce8"
+        "e1547f09-e954-4299-bd62-138045566872"
       ],
       "nsiState": "INSTANTIATED",
-      "nstId": "26c540a8-1e70-4242-beef-5e77dfa05a41",
-      "nstInfoId": "",
+      "nstId": "a7633ab5-bf8e-46af-a12d-4407479df863",
+      "nstName": "Example_NST",
+      "nstVersion": "1.0",
       "sapInfo": "",
       "scaleTime": "",
       "terminateTime": "",
       "updateTime": "",
-      "vendor": "5gTango"
-    }
+      "updated_at": "2018-07-16T14:03:02.204+00:00",
+      "uuid": "a75d1555-cc2c-4b96-864f-fa1ffe5c909a",
+      "vendor": "eu.5gTango"
+      }
 
 ## Request the information of all Network Slice instatiations:
 The following command allows you to get the latest information of all existing Network Slice Instantiations.
