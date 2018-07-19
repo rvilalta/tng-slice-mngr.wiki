@@ -1,7 +1,7 @@
 ## Instantiate a Network Slice:
 The following command allows you to launch an instantiation of a Network SLice Template (which contains might contain one or more Network Services inside).
 
-      curl -i -H "Content-Type:application/json" -X POST -d'{"nsiName": "_nsiName_", "nsiDescription": "_nsiDescription_", "nstId": "_nstID_"}' http://{base_url}:5998/api/nsilcm/v1/nsi
+      curl -i -H "Content-Type:application/json" -X POST -d'{"name": "_nsiName_", "description": "_nsiDescription_", "nstId": "_nstID_"}' http://{base_url}:5998/api/nsilcm/v1/nsi
 
 The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal. As described in this [son-gkeeper](https://github.com/sonata-nfv/son-gkeeper/wiki/Requests-usage#create-request), it might take some time to get the instantiation done (depending on the services inside the template). The status code of this response is equal to 201.
 
