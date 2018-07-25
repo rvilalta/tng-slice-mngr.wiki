@@ -26,7 +26,7 @@ To understand better how this component work, check the different API options fo
 
 This component allows you to work with an emulator of the SP (no SP is necessary), please reffer this [page](https://github.com/rvilalta/tng-slice-mngr/wiki/About-the-work-modes...) for further information.
 
-##How to start "playing" with the Network Slice manager ??
+## How to start "playing" with the Network Slice manager ??
 1. Create a template
 2. Launch an instantiation of the previous template
 3. Use any of the other options available in the APIs (presented in "APIs information" section).
