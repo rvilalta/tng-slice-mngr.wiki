@@ -4,18 +4,9 @@ Here we document the Network Slice Manager module belonging to SONATA (by 5GTang
 
 The Slice Manager has two objects to deal with. On one hand, there is the Network Slice Template and on the other hand, the network Slice Instantiation. The first component defines a set of services that might be deployed into a part of the network later on by using an instantiation of that template through a Network Slice Instantiation object.
 
-## Architecture and Internal Processes 
-### Architecture
+## About the Network Slice Manager...
 
-![Slice manager Architecture](https://github.com/sonata-nfv/tng-slice-mngr/blob/master/doc/images/architecture.JPG)
-
-### Internal Process (I): Create Network Slice Template
-
-![NetSlice Template Creation](https://github.com/sonata-nfv/tng-slice-mngr/blob/master/doc/images/NST_creation.JPG)
-
-### Internal Process (II): Create Network Slice Instantiation
-
-![NetSlice Instantiation Creation](https://github.com/sonata-nfv/tng-slice-mngr/blob/master/doc/images/NSI_creation.JPG)
+Please reffer to this [page]() for further informationa bout this component
 
 ## APIs information
 To understand better how this component work, check the different API options for each one of the two objects:
