@@ -3,7 +3,7 @@ The proposed Network Slice Manager internal architecture is shown in the followi
 
 ![Slice manager Architecture](https://github.com/sonata-nfv/tng-slice-mngr/blob/master/doc/images/architecture.JPG)
 
-The Network Slice Manager is a consumer of the REST APIs exposed by the MANO framework (reference point Os-Ma-nfvo [1]) and the Infrastructure Abstraction (IA). Within a Network Slice Manager, one can identify two main functions:
+The Network Slice Manager is a consumer of the REST APIs exposed by the MANO framework (reference point Os-Ma-nfvo [1](https://github.com/rvilalta/tng-slice-mngr/wiki/Architecture-and-Internal-Processes#references)) and the Infrastructure Abstraction (IA). Within a Network Slice Manager, one can identify two main functions:
 
 * The first function is responsible for assigning services and applications to network slices and for managing the lifecycle of these slices. We will call it the Slice Lifecycle Manager
 
