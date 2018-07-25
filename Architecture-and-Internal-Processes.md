@@ -8,7 +8,7 @@ The Network Slice Manager is a consumer of the REST APIs exposed by the MANO fra
 * The first function is responsible for assigning services and applications to network slices and for managing the lifecycle of these slices. We will call it the Slice Lifecycle Manager
 * The second function is responsible for mapping network slices to NSs. We will call it the Slice2NS Mapper
 
-_Slice Lifecycle Manager_
+#### _Slice Lifecycle Manager_
 The Slice Lifecycle Manager is responsible for the entire lifecycle management of the created network slice instance,  until it is terminated. Subsequent lifecycle events are likely to have an impact on the lifecycle of the underlying NSs, but not systematically.
 
 The Slice Lifecycle Manager function is responsible for the definition and update of Network Slice Templates (NST). If a customer facing service needs to be assigned to an existing NST, it can request a NST update. If not, a novel NST, might be created.
@@ -17,7 +17,7 @@ NSTs are then converted by the Slice2NS mapper into NSDs and flavours. Once the 
 
 SLM is responsible for interacting with SP Repositories and Catalogues.
 
-_Slice2NS Mapper_
+#### _Slice2NS Mapper_
 The Slice2NS Mapper functionality has to maintain an association between NST and NSDs identifiers, as well as an association between slice identifiers and NS instance identifiers. In next releases, it might also deal with the required combination/integration/concatenation of NSs.
 
 This behaviour might involve automatic generation of a new NSD, which might be explored in future releases.
