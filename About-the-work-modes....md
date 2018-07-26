@@ -3,13 +3,21 @@ This component allows you to work in two possible modes, **EMULATION MODE** or *
 
 ## Information about the modes: 
 * **REAL MODE** - a real Sonata SP is necessary pointed using the ENV variables in DockerFile.
-       ONATA_GTK_COMMON tng-gtk-common
+       
+       ENV SONATA_GTK_COMMON tng-gtk-common
+       
        ENV SONATA_GTK_COMMON_PORT 5000
+
        ENV SONATA_GTK_SP tng-gtk-sp
+
        ENV SONATA_GTK_SP_PORT 5000
+
        ENV SONATA_REP tng-rep
+
        ENV SONATA_REP_PORT 4012
+
        ENV SONATA_CAT tng-cat
+
        ENV SONATA_CAT_PORT 4011
 
 * **EMULATION MODE** - a simulation of the SP was programmed within the mapper.py file to simulate the answers coming from the SP.
