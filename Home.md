@@ -15,8 +15,8 @@ To understand better how this component work, check the different API options fo
 
 ## Component Usage Modes
 
-This component allows you to work with an emulator of the SP (no SP is necessary), please reffer this [page](https://github.com/rvilalta/tng-slice-mngr/wiki/About-the-work-modes...) for further information.
+This component allows you to work with an emulator of the SP (no SP is necessary), please reffer to the "[About-the-work-modes...](https://github.com/rvilalta/tng-slice-mngr/wiki/About-the-work-modes...)" page for further information.
 
 ## Network Slice Manager usage
 
-Go to the [Usage](https://github.com/rvilalta/tng-slice-mngr/wiki/How-to-use-this-component) page to learn how to use and "play" with the possible commands of this component.
+Go to the "[How to use this component](https://github.com/rvilalta/tng-slice-mngr/wiki/How-to-use-this-component)" page to learn how to use and "play" with the possible commands of this component.
