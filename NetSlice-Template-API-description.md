@@ -1,7 +1,7 @@
 ## Create a new Network Slice Template
 The following command allows you to create a Network SLice Template and define which Network Services will compose it by using their uuids.
 
-      curl -i -H "Content-Type:application/json" -X POST -d'{"nstName":"_NSTName_", "nstVersion":"_versionNum_", "author":"_designerName_", "nstNsdIds":[{"nstNsdId":"_NSuuid_"},{"nstNsdId":"_NSuuid_"}]}' http://{base_url}:5998/api/nst/v1/descriptors
+      curl -i -H "Content-Type:application/json" -X POST -d'{"nstName":"_NSTName_", "nstVersion":"_versionNum_", "author":"_designerName_", "nstNsdIds":[{"NsdId":"_NSuuid_"},{"NsdId":"_NSuuid_"}]}' http://{base_url}:5998/api/nst/v1/descriptors
 
 The following json structure shows the response of the previous curl command and what this module (tng-slice-mngr) returns to the portal with a status code equal to 201.
 
