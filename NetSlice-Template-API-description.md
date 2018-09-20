@@ -17,7 +17,7 @@ The following json structure shows the response of the previous curl command and
           "author": "5GTango",
           "name": "Example_NST",
           "notificationTypes": "",
-          "nstNsdIds": [
+          "sliceServices": [
             {
               "nsdID": "ae27790d-640f-4b8e-bdf4-04be24cb5335",
               "servname": "squid-haProxy",
